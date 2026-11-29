@@ -5,22 +5,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b8c56e71-f95a-4f9d-bbe0-8b36defecff7" name="Changes" comment="add task1, task2 and diagrams for them">
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/img_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/Log.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/schedule/Flight.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/schedule/Schedule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/schedule/ScheduleHistory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Airport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AirportObject.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AirportVisitor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AviationAuthorityReportVisitor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/FireSafetyVisitor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/FuelStorage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/JetBridge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Runway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/ServiceCostVisitor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Terminal.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task1-visitor.puml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task2-memento.puml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/Log.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Airport.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AirportObject.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AirportVisitor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AviationAuthorityReportVisitor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/FireSafetyVisitor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/FuelStorage.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/JetBridge.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Runway.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/ServiceCostVisitor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Terminal.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,7 +34,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="feature-hanna" />
+        <entry key="$PROJECT_DIR$" value="main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -70,10 +71,10 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "feature-hanna",
     "git.auto.fetch.suggestion.counter": "1",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/anichka/Завантажене/Telegram Desktop/lab16-behavioral",
+    "last_opened_file_path": "/home/anichka/TeamWork-Java/lab16-behavioral/docs/diagrams",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -125,17 +126,6 @@
     <MESSAGE value="add task1" />
     <MESSAGE value="add task1, task2 and diagrams for them" />
     <option name="LAST_COMMIT_MESSAGE" value="add task1, task2 and diagrams for them" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/Laba9/src/Main.java</url>
-          <line>9</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

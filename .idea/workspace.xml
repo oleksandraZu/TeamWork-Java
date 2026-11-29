@@ -4,34 +4,36 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b8c56e71-f95a-4f9d-bbe0-8b36defecff7" name="Changes" comment="add domain, infrastructure, ui, legacy">
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/common/EventLog.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/common/EventLog.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/flighttask/ConcreteFlightTaskBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/flighttask/ConcreteFlightTaskBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/flighttask/FlightTask.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/flighttask/FlightTask.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/flighttask/FlightTaskBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/flighttask/FlightTaskBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/flighttask/FlightTaskDirector.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/flighttask/FlightTaskDirector.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/DisplayBoardChannel.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/DisplayBoardChannel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/DisplayBoardMessage.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/DisplayBoardMessage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/EmailChannel.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/EmailChannel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/EmailMessage.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/EmailMessage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/FlightChange.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/FlightChange.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/Message.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/Message.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/MobileAppChannel.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/MobileAppChannel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/MobileAppMessage.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/MobileAppMessage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/NotificationChannel.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/NotificationChannel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/SmsChannel.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/SmsChannel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/airport-lab10/src/main/java/ua/bukovyna/airport/notification/SmsMessage.java" beforeDir="false" afterPath="$PROJECT_DIR$/airport-lab10/src/airport/notification/SmsMessage.java" afterDir="false" />
+    <list default="true" id="b8c56e71-f95a-4f9d-bbe0-8b36defecff7" name="Changes" comment="add task1, task2 and diagrams for them">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task1-visitor.puml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task2-memento.puml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/docs/diagrams/task2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/Log.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Airport.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AirportObject.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AirportVisitor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/AviationAuthorityReportVisitor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/FireSafetyVisitor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/FuelStorage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/JetBridge.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Runway.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/ServiceCostVisitor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab16-behavioral/src/main/java/ua/bukovyna/airport/visitor/Terminal.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="main" />
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="feature-oleksandra" />
+        <entry key="$PROJECT_DIR$" value="feature-hanna" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -68,12 +70,15 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "feature-oleksandra",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/anichka/Завантажене/airport-lab10",
+    "last_opened_file_path": "/home/anichka/Завантажене/Telegram Desktop/lab16-behavioral",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
@@ -81,13 +86,15 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/lab14-patterns/src/main/java/ua/bukovyna/airport" />
       <recent name="$PROJECT_DIR$/Laba8/src/main/java/ua/lab8" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/airport-lab10/src/airport" />
-      <recent name="$PROJECT_DIR$/airport-lab10/docs/diagrams" />
-      <recent name="$PROJECT_DIR$/airport-lab10/src" />
-      <recent name="$PROJECT_DIR$/Laba8" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/lab15/src/main/java/ua/bukovyna/lab15/strategy" />
+      <recent name="$PROJECT_DIR$/lab15/src/main/java/ua/bukovyna/lab15" />
+      <recent name="$PROJECT_DIR$/lab15" />
+      <recent name="$PROJECT_DIR$/lab14-patterns/docs/diagrams" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -114,7 +121,10 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="start working on &quot;Pragmatic Development Principles and SOLID Object-Oriented Design Principles&quot;" />
     <MESSAGE value="add domain, infrastructure, ui, legacy" />
-    <option name="LAST_COMMIT_MESSAGE" value="add domain, infrastructure, ui, legacy" />
+    <MESSAGE value="add task2" />
+    <MESSAGE value="add task1" />
+    <MESSAGE value="add task1, task2 and diagrams for them" />
+    <option name="LAST_COMMIT_MESSAGE" value="add task1, task2 and diagrams for them" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
